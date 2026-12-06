@@ -1,0 +1,6 @@
+# NOKIA CLOTH CO. — crawl everything, find the sitemap
+User-agent: *
+Allow: /
+
+# Swap localhost for the real domain on deploy
+Sitemap: http://localhost:8399/sitemap.xml

@@ -1,0 +1,7 @@
+# keep the upload to what the page actually requests
+hero frames/
+frames/*.jpg
+.git/
+.vercel/
+node_modules/
+*.log
